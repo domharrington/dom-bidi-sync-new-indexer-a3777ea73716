@@ -2,12 +2,9 @@
 title: Welcome to dom-bidi-sync-new-indexer
 hidden: false
 ---
-
 This is a change from bidi with the new indexer!
 
 This is a change in a new branch with the new indexer!
-
-Hey Marc!
 
 <Callout icon="📘" theme="info">
   **Template:**  Delete this callout and edit this page with your content and links.
@@ -15,6 +12,7 @@ Hey Marc!
 
 <Cards>
   {/* Edit the props below to customize these components */}
+
   <Card title="Quick Start" href="#" icon="fa-duotone fa-rocket-launch">Learn how to get started with our product</Card>
 
   <Card title="API Reference" href="#" icon="fa-duotone fa-code-simple">Explore endpoints and build your integration</Card>
