@@ -2,6 +2,9 @@
 title: Welcome to dom-bidi-sync-new-indexer
 hidden: false
 ---
+
+This is a change from bidi with the new indexer!
+
 <Callout icon="📘" theme="info">
   **Template:**  Delete this callout and edit this page with your content and links.
 </Callout>
